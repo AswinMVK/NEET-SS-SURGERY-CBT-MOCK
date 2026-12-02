@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEET-SS General Surgery CBT Mock — Shock & Blood Transfusion</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+body{background:#f0f2f5;color:#1e293b;display:flex;flex-direction:column;min-height:100vh}
+.topbar{background:#1b365d;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:30}
+.topbar h1{font-size:15px;font-weight:700}
+.topbar small{font-size:11px;color:#cbd5e1;display:block}
+.subbar{background:#fff;border-bottom:1px solid #cbd5e1;padding:6px 16px;display:flex;justify-content:space-between;align-items:center;font-size:12px;flex-wrap:wrap;gap:6px}
+.main{flex:1;display:grid;grid-template-columns:1fr 310px;gap:12px;padding:12px;max-width:1360px;width:100%;margin:0 auto}
+@media(max-width:860px){.main{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid #cbd5e1;border-radius:4px;display:flex;flex-direction:column}
+.qhead{background:#f8fafc;border-bottom:1px solid #e2e8f0;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}
+.qbody{padding:16px;flex:1}
+.qtext{font-size:15px;line-height:1.55;margin-bottom:16px;color:#0f172a}
+.opt{display:flex;align-items:flex-start;gap:10px;border:1px solid #cbd5e1;border-radius:4px;padding:11px 12px;margin-bottom:10px;cursor:pointer;background:#fff;font-size:14px;line-height:1.45;text-align:left;width:100%}
+.opt:hover{background:#f1f5f9;border-color:#2563eb}
+.opt.sel{background:#eff6ff;border:2px solid #2563eb}
+.opt b{min-width:24px;height:24px;border-radius:50%;background:#e2e8f0;display:flex;align-items:center;justify-content:center;font-size:12px}
+.opt.sel b{background:#2563eb;color:#fff}
+.qfoot{background:#f8fafc;border-top:1px solid #e2e8f0;padding:10px 14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.btn{padding:8px 13px;border:1px solid #94a3b8;border-radius:3px;font-size:12px;font-weight:700;cursor:pointer;background:#fff;color:#1e293b}
+.btn-save{background:#16a34a;border-color:#15803d;color:#fff}
+.btn-mark{background:#7e22ce;border-color:#6b21a8;color:#fff}
+.btn-sub{background:#dc2626;border-color:#b91c1c;color:#fff}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px;border-bottom:1px solid #e2e8f0;font-size:11px}
+.leg{display:flex;align-items:center;gap:6px}
+.dot{width:20px;height:20px;border-radius:3px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:10px;border:1px solid #94a3b8}
+.st-nv{background:#f1f5f9;color:#334155}
+.st-na{background:#ef4444;color:#fff;border-color:#dc2626;border-radius:0 0 8px 8px}
+.st-an{background:#22c55e;color:#fff;border-color:#16a34a;border-radius:8px 8px 0 0}
+.st-mr{background:#9333ea;color:#fff;border-color:#7e22ce;border-radius:50%}
+.st-am{background:#9333ea;color:#fff;border-color:#16a34a;border-radius:50%;box-shadow:inset 0 0 0 2px #22c55e}
+.pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:10px;max-height:380px;overflow-y:auto}
+.ptile{padding:9px 2px;text-align:center;cursor:pointer;font-size:12px;font-weight:700}
+.ptile.cur{outline:2px solid #0284c7;outline-offset:1px}
+#result{display:none;max-width:1150px;margin:16px auto;padding:0 12px;width:100%}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:12px 0}
+.kpi{background:#f8fafc;border:1px solid #cbd5e1;padding:12px;border-radius:4px;text-align:center}
+.kpi span{font-size:11px;color:#64748b;display:block}
+.kpi strong{font-size:20px;color:#1b365d}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:10px}
+th,td{border:1px solid #cbd5e1;padding:7px 9px;text-align:left}
+th{background:#1b365d;color:#fff}
+.sol{border:1px solid #cbd5e1;border-left-width:5px;border-radius:4px;padding:10px 12px;font-size:13px;line-height:1.5}
+.sol.ok{border-left-color:#16a34a}.sol.bad{border-left-color:#dc2626}.sol.skip{border-left-color:#94a3b8}
+.sol p{margin-top:4px}
+.tag{font-size:11px;font-weight:700;color:#475569}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div><h1>NEET-SS SURGERY CBT MOCK: SHOCK & BLOOD TRANSFUSION</h1><small id="sub-title">Bailey & Love Ch. 2 • Untimed Practice • +4 / -1 Scheme</small></div>
+  <button class="btn btn-sub" onclick="finishExam()">SUBMIT TEST</button>
+</div>
+<div class="subbar">
+  <span>Candidate: <strong>Dr. Venkatachalam</strong> | Paper: General Surgery (Principle Module)</span>
+  <span id="prog-info">Attempted: 0 / 0</span>
+</div>
+
+<div class="main" id="cbt">
+  <div class="panel">
+    <div class="qhead">
+      <span id="q-no">Question No. 1</span>
+      <span id="q-cat" style="color:#1d4ed8">Pathophysiology</span>
+      <span>Marks: +4, -1</span>
+    </div>
+    <div class="qbody">
+      <div class="qtext" id="q-stem"></div>
+      <div id="q-opts"></div>
+    </div>
+    <div class="qfoot">
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <button class="btn" onclick="go(cur-1)">« Previous</button>
+        <button class="btn btn-mark" onclick="markNext()">Mark for Review & Next</button>
+        <button class="btn" onclick="clearResp()">Clear Response</button>
+      </div>
+      <button class="btn btn-save" onclick="saveNext()">Save & Next »</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="legend">
+      <div class="leg"><span class="dot st-an" id="cnt-an">0</span> Answered</div>
+      <div class="leg"><span class="dot st-na" id="cnt-na">0</span> Not Answered</div>
+      <div class="leg"><span class="dot st-nv" id="cnt-nv">0</span> Not Visited</div>
+      <div class="leg"><span class="dot st-mr" id="cnt-mr">0</span> Marked Review</div>
+      <div class="leg" style="grid-column:span 2"><span class="dot st-am" id="cnt-am">0</span> Answered & Marked (Evaluated)</div>
+    </div>
+    <div style="background:#1b365d;color:#fff;padding:6px 10px;font-size:12px;font-weight:700">Question Palette (Click to Jump)</div>
+    <div class="pgrid" id="palette"></div>
+  </div>
+</div>
+
+<div id="result">
+  <div class="panel" style="padding:16px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+      <h2>NEET-SS CBT Scorecard & Analysis</h2>
+      <div style="display:flex;gap:8px">
+        <button class="btn" onclick="dlCSV()">Download CSV</button>
+        <button class="btn btn-save" onclick="location.reload()">Re-attempt Mock</button>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <h3 style="margin-top:14px;font-size:14px">Section-Wise Accuracy Breakdown</h3>
+    <table id="sec-tbl"><thead><tr><th>Subtopic</th><th>Score</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Accuracy</th></tr></thead><tbody></tbody></table>
+    <h3 style="margin-top:18px;font-size:14px">Detailed Solutions & Bailey & Love References</h3>
+    <div id="sols" style="margin-top:10px;display:flex;flex-direction:column;gap:10px"></div>
+  </div>
+</div>
+
+<script>
+// Format: [Category, Stem, [OptA, OptB, OptC, OptD], CorrectIdx, Rationale]
+const DB = [
+["Pathophysiology","A 48-yr male post-blunt trauma has HR 88/min, BP 118/76 mmHg & UO 45 mL/h after resuscitation, but base deficit remains 7 mmol/L with hyperlactataemia for 14 h. This occult hypoperfusion carries:",["No added risk once UO >0.5 mL/kg/h","2- to 3-fold higher mortality, infection & MODS","Immediate indication for vasopressin","Certainty of neurogenic shock"],1,"Occult hypoperfusion (metabolic acidosis despite normal vitals/UO) >12 h increases mortality 2–3x, infection & MODS."],
+["Pathophysiology","When cellular glucose is exhausted during ischaemic shock, anaerobic respiration ceases and failure of which pump leads to lysosomal release and cell lysis?",["Na+/K+ ATPase pump","Ca2+/Mg2+ exchanger","H+/K+ antiporter","Cl-/HCO3- exchanger"],0,"Na+/K+ pump failure in cell membrane and organelles causes cell lysis and K+ release into blood."],
+["Pathophysiology","What systemic acid-base compensation occurs early in response to metabolic lactic acidosis in shock?",["Primary respiratory acidosis","Compensatory respiratory alkalosis via hyperventilation","Metabolic alkalosis","Apneustic CO2 retention"],1,"Metabolic acidosis & sympathetic drive increase RR and minute ventilation to excrete CO2 (compensatory respiratory alkalosis)."],
+["Pathophysiology","According to Bailey & Love, ischaemia-reperfusion injury can currently ONLY be attenuated by:",["High-dose methylprednisolone","Reducing extent and duration of tissue hypoperfusion","Prophylactic allopurinol","Therapeutic hypercapnia"],1,"Reperfusion injury can currently ONLY be attenuated by reducing the extent and duration of tissue hypoperfusion."],
+["Pathophysiology","Hypoxia and acidosis in shock activate complement and prime neutrophils, generating free radicals and cytokines that injure capillary endothelium, resulting in:",["Intravascular hypervolaemia","Endothelial gaps, tissue oedema & worsening cellular hypoxia","Immediate hypertension","Decreased vascular permeability"],1,"Damaged endothelium loses integrity ('leaky'), allowing fluid leakage into interstitium and worsening cellular hypoxia."],
+["Pathophysiology","Which endocrine triad is activated during the systemic response to decreased preload in shock?",["RAAS, hypothalamic vasopressin (ADH) & adrenal cortisol","ANP, calcitonin & insulin","Thyroxine, PTH & glucagon","Somatostatin, VIP & secretin"],0,"RAAS activation, hypothalamic ADH release, and adrenal cortisol secretion preserve Na+/water and sensitize cells to catecholamines."],
+["Classification","Which statement regarding hypovolaemic shock is emphasized in Bailey & Love?",["It is uncommon in surgical trauma","Absolute or relative hypovolaemia must be excluded/treated first in all shocked states","It never coexists with septic shock","It requires external blood loss"],1,"Hypovolaemia is the most common shock form, is a component of all shock types, and must be excluded/treated first."],
+["Classification","Severe acute pancreatitis or intestinal obstruction causes hypovolaemic shock primarily via:",["Osmotic diuresis","Third-spacing of fluid into GI tract and interstitial spaces","Primary myocardial depression","Histamine-mediated vasodilation"],1,"Non-haemorrhagic hypovolaemic shock includes 'third-spacing' into GI tract/interstitium (e.g., bowel obstruction, pancreatitis)."],
+["Classification","Which clinical sign helps distinguish cardiogenic shock from pure hypovolaemic shock?",["Cool pale extremities","Oliguria <0.5 mL/kg/h","Venous hypertension with pulmonary or systemic oedema","Elevated base deficit"],2,"Evidence of venous hypertension (raised JVP) with pulmonary or systemic oedema may coexist with shock signs in cardiogenic shock."],
+["Classification","All of the following cause obstructive shock EXCEPT:",["Cardiac tamponade","Tension pneumothorax","Massive pulmonary embolism","High cervical spinal cord transection"],3,"Tamponade, tension pneumothorax, massive PE & air embolism obstruct cardiac filling (obstructive); high cord injury causes neurogenic distributive shock."],
+["Classification","Why is ScvO2 characteristically >70% in early hyperdynamic septic shock?",["Increased tissue O2 extraction","Microvascular AV shunting & cellular O2 utilization dysfunction","High Hb O2 affinity","Low cardiac output"],1,"Microvascular maldistribution with AV shunting and cellular dysoxia prevents O2 extraction, leaving venous blood O2-rich (>70%)."],
+["Classification","How do anaphylactic and neurogenic shock differ in the mechanism of distributive vasodilation?",["Both are histamine-mediated","Anaphylaxis is due to histamine release; neurogenic shock is due to failure of sympathetic outflow","Neurogenic shock has high SVR","Anaphylaxis causes bradycardia"],1,"Anaphylaxis causes vasodilation via histamine release; high spinal cord injury causes failure of sympathetic outflow/vascular tone."],
+["Classification","Which endocrine emergency mimics neurogenic shock with hypotension AND bradycardia?",["Thyrotoxic crisis","Hypothyroidism","Phaeochromocytoma","Conn syndrome"],1,"Hypothyroidism causes disordered vascular/cardiac catecholamine responsiveness, producing low inotropy and bradycardia like neurogenic shock."],
+["Classification","How can thyrotoxicosis present haemodynamically when causing endocrine shock?",["Low-output bradycardic shock","High-output cardiac failure","Pure hypovolaemia","Obstructive tamponade"],1,"Thyrotoxicosis may cause a high-output cardiac failure, whereas hypothyroidism causes low inotropy and bradycardia."],
+["Haemodynamics","In Table 2.1, which haemodynamic profile characterizes obstructive shock?",["CO Low, SVR High, Venous Pressure High, ScvO2 Low","CO Low, SVR High, Venous Pressure Low, ScvO2 Low","CO High, SVR Low, Venous Pressure Low, ScvO2 High","CO High, SVR High, Venous Pressure High, ScvO2 Normal"],0,"Both cardiogenic and obstructive shock show Low CO, High SVR, High Venous Pressure, Low ScvO2 & High Base Deficit."],
+["Haemodynamics","According to Table 2.1, which single parameter differentiates hypovolaemic from cardiogenic shock?",["Cardiac output","Systemic vascular resistance","Venous pressure","Mixed venous O2 saturation"],2,"Venous pressure is LOW in hypovolaemic shock and HIGH in cardiogenic shock; CO, SVR, ScvO2 & base deficit move identically."],
+["Haemodynamics","In Table 2.1, distributive shock characteristically exhibits:",["Low CO, High SVR, High Venous Pressure","High CO, Low SVR, Low Venous Pressure, High ScvO2","Low CO, Low SVR, High Venous Pressure","High CO, High SVR, Low Venous Pressure"],1,"Distributive shock shows High CO, Low SVR, Low Venous Pressure, High ScvO2 & High Base Deficit (though late sepsis may have myocardial depression)."],
+["Severity","Loss of approximately what percentage of circulating blood volume remains within normal compensatory mechanisms?",["5%","15%","30%","45%"],1,"Loss of ~15% circulating volume is within normal compensatory mechanisms; BP usually falls only after 30–40% loss."],
+["Severity","In Table 2.2 (Clinical features of shock), blood pressure FIRST shows 'Mild hypotension' in which severity grade?",["Compensated","Mild","Moderate","Severe"],2,"BP is Normal in Compensated and Mild shock (narrowed pulse pressure in Mild), and drops to Mild hypotension in Moderate shock."],
+["Severity","A shocked patient is drowsy, has urine output <0.5 mL/kg/h, increased RR, markedly increased pulse, and mild hypotension. Grade:",["Compensated","Mild","Moderate","Severe"],2,"Table 2.2 Moderate shock: Lactic acidosis +, UO reduced (<0.5 mL/kg/h), Drowsy, RR increased, Pulse markedly increased, Mild hypotension."],
+["Severity","In Table 2.2, what is the conscious level across Compensated, Mild, Moderate, and Severe shock respectively?",["Normal → Mild anxiety → Drowsy → Comatose","Normal → Drowsy → Confused → Comatose","Mild anxiety → Normal → Agitated → Comatose","Normal → Normal → Drowsy → Unconscious"],0,"Table 2.2 Conscious level: Compensated (Normal), Mild (Mild anxiety), Moderate (Drowsy), Severe (Comatose)."],
+["Pitfalls","Why is capillary refill time an unreliable standalone indicator of shock in adults?",["Always prolonged in septic shock","Varies widely in adults, may be normal in early shock, and stays brisk in distributive shock","Correlates strictly with MAP","Only changes after >40% blood loss"],1,"Capillary refill varies widely in adults, may be normal in early shock, and stays brisk with warm peripheries in septic shock."],
+["Pitfalls","A 21-yr male with a penetrating abdominal stab wound has BP 84/48 mmHg and HR 56/min. What explains the lack of tachycardia?",["Beta-blocker toxicity","Paradoxical bradycardia seen in young patients with penetrating trauma and minimal tissue damage","Myocardial infarction","Hypothyroidism"],1,"Young patients with penetrating trauma and haemorrhage but little tissue damage may exhibit paradoxical bradycardia instead of tachycardia."],
+["Pitfalls","An 80-yr hypertensive male presents after GI bleed with BP 118/74 mmHg and HR 72/min (on metoprolol). Why is this a pitfall?",["BP 118/74 is hypertensive for him","He is hypotensive relative to his hypertensive baseline and beta-blockers blunt tachycardia","Elderly patients do not develop lactic acidosis","Metoprolol causes peripheral vasoconstriction"],1,"Normally hypertensive elderly patients with 'normal' BP may actually be hypotensive for them, while beta-blockers block tachycardia."],
+["Consequences","Unresuscitatable shock is characterized by:",["Rapid response to norepinephrine","Cellular ischaemia, myocardial depression unresponsive to inotropes, and loss of peripheral vasomotor responsiveness","Isolated renal tubular necrosis","Reversible metabolic alkalosis"],1,"Prolonged profound shock causes cell death, myocardial depression unresponsive to fluid/inotropes, and vasomotor paralysis leading to death."],
+["Consequences","Multiple organ failure (MOF) is defined as failure of how many organ systems, and what is its approximate mortality?",["≥2 organ systems; nearly 60% mortality","≥3 organ systems; 30% mortality","≥2 organ systems; 25% mortality","≥4 organ systems; 90% mortality"],0,"MOF is defined as two or more failed organ systems, has no specific treatment beyond organ support, and carries ~60% mortality."],
+["Consequences","Which four manifestations are listed in Summary Box 2.2 ('Effects of organ failure')?",["ARDS, Acute renal insufficiency, Coagulopathy, Cardiovascular failure","Hepatic coma, ARDS, Ileus, DIC","Renal failure, Stroke, MI, Sepsis","ARDS, Pancreatitis, Coagulopathy, Adrenal failure"],0,"Summary Box 2.2: Lung (ARDS), Kidney (Acute renal insufficiency), Clotting (Coagulopathy), Cardiac (Cardiovascular failure)."],
+["Resuscitation","In immediate shock resuscitation, what is the strict order of priorities?",["Two wide-bore IV lines before airway","Ensure patent airway and adequate oxygenation/ventilation first, then cardiovascular resuscitation","Vasopressors before breathing control","FAST scan before airway assessment"],1,"Ensure patent airway and adequate oxygenation/ventilation first; once 'airway' and 'breathing' are controlled, address circulation."],
+["Resuscitation","In active haemorrhage (ruptured AAA, major trauma), why is high-volume fluid therapy before surgical haemorrhage control harmful?",["Induces hyperkalaemia","Raises BP (increasing bleeding) while cooling the patient and diluting coagulation factors","Causes coronary spasm","Triggers neurogenic shock"],1,"Raising BP increases bleeding from the unoccluded site while fluids cool the patient and dilute clotting factors; surgery must proceed in parallel."],
+["Resuscitation","Why must a patient with bowel obstruction and hypovolaemic shock be resuscitated BEFORE surgery?",["To prevent malignant hyperthermia","Anaesthesia-induced hypovolaemia + surgical injury exacerbates inflammation and end-organ failure","To normalize serum amylase first","To avoid postoperative ileus"],1,"Unlike active bleeding, bowel obstruction requires preoperative resuscitation so anaesthesia + surgery do not worsen inflammation and MOF."],
+["Resuscitation","Giving an inotrope or chronotrope to an empty hypovolaemic heart will:",["Restore coronary perfusion safely","Rapidly deplete myocardial O2 reserves and reduce diastolic filling","Increase preload via venoconstriction","Prevent arrhythmias"],1,"Inotropes/chronotropes in an empty heart deplete myocardial O2, reduce diastolic filling/coronary perfusion, and cause irreversible shock."],
+["Resuscitation","Why are central venous catheters unsuitable for rapid volume resuscitation in shock?",["Cause red cell haemolysis","Too high a resistance due to length and narrow lumen","Induce air embolism","Cannot infuse crystalloids"],1,"Use short, wide-bore peripheral cannulae; long, narrow central lines have high resistance and are better for monitoring than rapid fluid replacement."]
+];
+const N = DB.length, L = ['A','B','C','D'];
+// st: 0 not visited, 1 not answered, 2 answered, 3 marked, 4 answered & marked
+const S = DB.map(() => ({sel:null, mark:false, vis:false}));
+let cur = 0, done = false;
+
+function status(i){
+  const s = S[i];
+  if(!s.vis) return 0;
+  if(s.sel!==null) return s.mark ? 4 : 2;
+  return s.mark ? 3 : 1;
+}
+const CLS = ['st-nv','st-na','st-an','st-mr','st-am'];
+
+function buildPalette(){
+  const p = document.getElementById('palette'); p.innerHTML = '';
+  DB.forEach((_, i) => {
+    const t = document.createElement('div');
+    t.className = 'ptile dot ' + CLS[status(i)] + (i===cur ? ' cur' : '');
+    t.style.width = 'auto'; t.style.height = 'auto';
+    t.textContent = i+1;
+    t.onclick = () => go(i);
+    p.appendChild(t);
+  });
+  const c = [0,0,0,0,0];
+  DB.forEach((_, i) => c[status(i)]++);
+  document.getElementById('cnt-nv').textContent = c[0];
+  document.getElementById('cnt-na').textContent = c[1];
+  document.getElementById('cnt-an').textContent = c[2];
+  document.getElementById('cnt-mr').textContent = c[3];
+  document.getElementById('cnt-am').textContent = c[4];
+  document.getElementById('prog-info').textContent = 'Attempted: ' + (c[2]+c[4]) + ' / ' + N;
+}
+
+function render(){
+  const q = DB[cur];
+  S[cur].vis = true;
+  document.getElementById('q-no').textContent = 'Question No. ' + (cur+1) + ' / ' + N;
+  document.getElementById('q-cat').textContent = q[0];
+  document.getElementById('q-stem').textContent = q[1];
+  const o = document.getElementById('q-opts'); o.innerHTML = '';
+  q[2].forEach((txt, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'opt' + (S[cur].sel===i ? ' sel' : '');
+    const k = document.createElement('b'); k.textContent = L[i];
+    const sp = document.createElement('span'); sp.textContent = txt;
+    b.appendChild(k); b.appendChild(sp);
+    b.onclick = () => { S[cur].sel = i; render(); };
+    o.appendChild(b);
+  });
+  buildPalette();
+}
+
+function go(i){ if(done) return; if(i<0||i>=N) return; cur = i; render(); window.scrollTo({top:0}); }
+function saveNext(){ S[cur].mark = false; if(cur < N-1) go(cur+1); else render(); }
+function markNext(){ S[cur].mark = true; if(cur < N-1) go(cur+1); else render(); }
+function clearResp(){ S[cur].sel = null; S[cur].mark = false; render(); }
+
+function finishExam(){
+  const att = S.filter(s => s.sel!==null).length;
+  if(!confirm('Submit test? You have attempted ' + att + ' of ' + N + ' questions.')) return;
+  done = true;
+  let correct=0, wrong=0, skip=0; const sec = {};
+  const sols = document.getElementById('sols'); sols.innerHTML = '';
+  DB.forEach((q, i) => {
+    const s = S[i], cat = q[0];
+    sec[cat] = sec[cat] || {c:0,w:0,s:0};
+    let cls, verdict;
+    if(s.sel===null){ skip++; sec[cat].s++; cls='skip'; verdict='Skipped'; }
+    else if(s.sel===q[3]){ correct++; sec[cat].c++; cls='ok'; verdict='Correct (+4)'; }
+    else { wrong++; sec[cat].w++; cls='bad'; verdict='Wrong (−1)'; }
+    const d = document.createElement('div'); d.className = 'sol ' + cls;
+    const h = document.createElement('div');
+    h.innerHTML = '<span class="tag"></span>';
+    h.firstChild.textContent = 'Q' + (i+1) + ' • ' + cat + ' • ' + verdict;
+    const st = document.createElement('div'); st.style.marginTop='4px'; st.style.fontWeight='700'; st.textContent = q[1];
+    const y = document.createElement('p');
+    y.textContent = 'Your answer: ' + (s.sel===null ? 'Not attempted' : L[s.sel] + '. ' + q[2][s.sel]);
+    const a = document.createElement('p');
+    a.textContent = 'Correct answer: ' + L[q[3]] + '. ' + q[2][q[3]];
+    const r = document.createElement('p'); r.style.color='#334155';
+    r.textContent = 'Explanation: ' + q[4];
+    [h,st,y,a,r].forEach(e => d.appendChild(e));
+    sols.appendChild(d);
+  });
+  const score = correct*4 - wrong, max = N*4;
+  const acc = att ? Math.round(correct/att*100) : 0;
+  document.getElementById('kpis').innerHTML =
+    [['Score', score + ' / ' + max], ['Attempted', att + ' / ' + N], ['Correct', correct], ['Wrong', wrong], ['Skipped', skip], ['Accuracy', acc + '%']]
+    .map(k => '<div class="kpi"><span>' + k[0] + '</span><strong>' + k[1] + '</strong></div>').join('');
+  const tb = document.querySelector('#sec-tbl tbody'); tb.innerHTML = '';
+  Object.keys(sec).forEach(k => {
+    const v = sec[k], a2 = (v.c+v.w) ? Math.round(v.c/(v.c+v.w)*100) : 0;
+    const tr = document.createElement('tr');
+    [k, v.c*4 - v.w, v.c, v.w, v.s, a2 + '%'].forEach(x => { const td = document.createElement('td'); td.textContent = x; tr.appendChild(td); });
+    tb.appendChild(tr);
+  });
+  document.getElementById('cbt').style.display = 'none';
+  document.getElementById('result').style.display = 'block';
+  window.scrollTo({top:0});
+}
+
+function dlCSV(){
+  const esc = v => '"' + String(v).replace(/"/g,'""') + '"';
+  const rows = [['Q No','Category','Question','Your Answer','Correct Answer','Result','Marks']];
+  DB.forEach((q, i) => {
+    const s = S[i].sel;
+    const res = s===null ? 'Skipped' : s===q[3] ? 'Correct' : 'Wrong';
+    rows.push([i+1, q[0], q[1], s===null ? '' : L[s], L[q[3]], res, res==='Correct' ? 4 : res==='Wrong' ? -1 : 0]);
+  });
+  const blob = new Blob(['\ufeff' + rows.map(r => r.map(esc).join(',')).join('\n')], {type:'text/csv;charset=utf-8'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = 'NEET-SS_Shock_Mock_Result.csv'; document.body.appendChild(a); a.click(); a.remove();
+}
+
+document.getElementById('sub-title').textContent = 'Bailey & Love Ch. 2 • ' + N + ' Questions • Untimed Practice • +4 / -1 Scheme';
+document.addEventListener('keydown', e => {
+  if(done) return;
+  if(e.key==='ArrowRight') go(cur+1);
+  else if(e.key==='ArrowLeft') go(cur-1);
+  else if(['1','2','3','4'].includes(e.key)){ S[cur].sel = +e.key-1; render(); }
+});
+render();
+</script>
+</body>
+</html>
